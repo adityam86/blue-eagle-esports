@@ -1,7 +1,8 @@
 import axios from 'axios';
 
-// Set base configurations
-axios.defaults.baseURL = 'http://localhost:5000';
+// In production (Vercel), uses VITE_API_URL = your Render backend URL
+// In local dev, falls back to localhost:5000
+axios.defaults.baseURL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
 axios.interceptors.response.use(
   (response) => response,
