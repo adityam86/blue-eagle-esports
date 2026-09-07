@@ -1,4 +1,10 @@
 {
+  "name": "blue-eagle-esports",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd client && npm install && npm run build"
+  },
   "dependencies": {
     "mongoose": "^9.6.2",
     "react-player": "^3.4.0"
